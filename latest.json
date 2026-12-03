@@ -1,35 +1,35 @@
 {
-  "version": "0.13.260",
+  "version": "0.13.261",
   "notes": "See the assets to download and install. Auto-update is built in.",
-  "pub_date": "2026-12-03T07:39:04.000Z",
+  "pub_date": "2026-12-03T09:27:09.000Z",
   "platforms": {
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2w2NGk0bGdLYzhNYWdpWDFlNURWS2VJMHdXOG1tY1k4T040LzRoNjhiV1NXNVdtRGUrNGREajdaeE55aVZTM21TaytJRXVkR0JxODZ0QTZRYmdoNlV2ekd2NFhlL2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjgyODAxCWZpbGU6QWdvcmFnb18wLjEzLjI2MF9hbWQ2NC5BcHBJbWFnZQoxMmxNTmdXSEd2V09EVDc2a3ZnYVFmdEVSS1MwTUZVYm4rdTZpaFpOVXREa21laW1XR0xDc1VYd0F0NVNOM3p4YzI4T3UwQ2ZEWTFTczF2WWl6ZWRCdz09Cg==",
-      "url": "https://api.github.com/repos/southglory/agorago-releases/releases/assets/826106441"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2w2NGk0bGdLYzh2bFRQS29zc2haZWlDL2tBWGZrNWhTUElkZEhVZ2MwVDFCZTB0V04wdXFCMDdMTUo5K05KdEtJMW5iNU5MWHVrNng0a0ZMMnBOUXovRkJmVUhqSHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg5MTA1CWZpbGU6QWdvcmFnb18wLjEzLjI2MV9hbWQ2NC5BcHBJbWFnZQoxRys5VE9wZ0ZUV0NSZzVEVVBIMEI5MFlHMml1emRxUjcwZVRYazB6WlVhcTIybFB6WnBQZU8wZ3Bza0gyZmFtZWxocTQ0bGdoQ0ZKbWhvdDhqUG9Cdz09Cg==",
+      "url": "https://api.github.com/repos/southglory/agorago-releases/releases/assets/826475058"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2w2NGk0bGdLYzhNYWdpWDFlNURWS2VJMHdXOG1tY1k4T040LzRoNjhiV1NXNVdtRGUrNGREajdaeE55aVZTM21TaytJRXVkR0JxODZ0QTZRYmdoNlV2ekd2NFhlL2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjgyODAxCWZpbGU6QWdvcmFnb18wLjEzLjI2MF9hbWQ2NC5BcHBJbWFnZQoxMmxNTmdXSEd2V09EVDc2a3ZnYVFmdEVSS1MwTUZVYm4rdTZpaFpOVXREa21laW1XR0xDc1VYd0F0NVNOM3p4YzI4T3UwQ2ZEWTFTczF2WWl6ZWRCdz09Cg==",
-      "url": "https://api.github.com/repos/southglory/agorago-releases/releases/assets/826106441"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2w2NGk0bGdLYzh2bFRQS29zc2haZWlDL2tBWGZrNWhTUElkZEhVZ2MwVDFCZTB0V04wdXFCMDdMTUo5K05KdEtJMW5iNU5MWHVrNng0a0ZMMnBOUXovRkJmVUhqSHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg5MTA1CWZpbGU6QWdvcmFnb18wLjEzLjI2MV9hbWQ2NC5BcHBJbWFnZQoxRys5VE9wZ0ZUV0NSZzVEVVBIMEI5MFlHMml1emRxUjcwZVRYazB6WlVhcTIybFB6WnBQZU8wZ3Bza0gyZmFtZWxocTQ0bGdoQ0ZKbWhvdDhqUG9Cdz09Cg==",
+      "url": "https://api.github.com/repos/southglory/agorago-releases/releases/assets/826475058"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2w2NGk0bGdLY3dGWmtaL3g3TG1TR1c5b1VQRnhSQ0pVNnhIbFpLbkxuS2VFZmlFNlo5ckdoN0lpanNIT2ErS0tQYm9objVPMkRISVppRVlwMG5YMno2bzc3a0FBeXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjgyODA0CWZpbGU6QWdvcmFnb18wLjEzLjI2MF9hbWQ2NC5kZWIKRUZIUW9BMXBKeHI4SldLeExwcVpsNE0zMktoWVI4NlZOeWJkQ0xQd0xMeUhnNHppQnhDU2tjaURBRldSTVJhZFQzZEtBbVdYSndoOTRRZ3FwT1VwQlE9PQo=",
-      "url": "https://api.github.com/repos/southglory/agorago-releases/releases/assets/826106447"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2w2NGk0bGdLYzZJSlllT2lvdE5vaVV5UjVVa2dGeUIrUG1GSXU5WG1lRllCaEQvakFOZ0pLclc4ZjlKTXNZbTQ5NkNxRkxMSWo3S3lSVlQvTE9XcDNkR3lVb20xMmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg5MTA2CWZpbGU6QWdvcmFnb18wLjEzLjI2MV9hbWQ2NC5kZWIKTDlLOVZxUXV5L1MvNUk3Rit1NTFoWVJpWkdTTm5YMkJjeGdsNkdTdjluN0JOK0F6b3I3ZU1Td0FxV25zUERYQjFFeEphOVZhOUJHcmlHREM0Q1FCQ0E9PQo=",
+      "url": "https://api.github.com/repos/southglory/agorago-releases/releases/assets/826475065"
     },
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2w2NGk0bGdLYzgwSHpmRVhlYzlqaEIyOEcxMWtULzhTUDhZNHV5elFqbEgycHdLSU0zdUcwb3RVa0lTbXhOaWpLMEh0ZzlOakhNNUtEWHBMOWM1ZkxwU3AwMGpMREFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjgyODA2CWZpbGU6QWdvcmFnby0wLjEzLjI2MC0xLng4Nl82NC5ycG0KdTg3OU9Ydm11SHVZN3h6S08vRi9xYm5nVjNGUGlPWEF3NUtnbzZBV09uRkN2MnZ4cVcvbGdPR1Q4WEZ6SGF0SUVYTmhEU29wK2QvK0lXRVl4NXFRQUE9PQo=",
-      "url": "https://api.github.com/repos/southglory/agorago-releases/releases/assets/826106390"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2w2NGk0bGdLYzQ5NUVtbU9aYW5WNDhLNCtVdUdZQTNMNnlKY01RanNFekJROHM1SjRwMmpVb2MwVFFRVFlTMndnam8yKzFlQy9LYjJleUNhSjRKejNtTGpPaUVHaUFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Mjg5MTA3CWZpbGU6QWdvcmFnby0wLjEzLjI2MS0xLng4Nl82NC5ycG0KQXBRbStVSjhhTXd6bzB5ak9uR1FvdlpKaVBDcEdJR29xVzJPSDVtMFcxR2Z3amVzVnFHYXA0WUhxNTc4Y093dXJLeEkyaitpTFA5V3hVenVWRkFVQ0E9PQo=",
+      "url": "https://api.github.com/repos/southglory/agorago-releases/releases/assets/826474987"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2w2NGk0bGdLYzB6RzdaNGdUMlI5bXVUeURZVUhZN0xxNUhORVgxeFQ2NXhCUUEvSTVUTmpxOVhtN2VmdWh2OTE5U25ieHZhbEZBVE56NjN5a25sWUltRkhQdWxpQXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjgzNTM2CWZpbGU6QWdvcmFnb18wLjEzLjI2MF94NjRfZW4tVVMubXNpCnBLdVAwSUUwbG1NUlJxeTMxb2VwTURBTlNxMVh2THdHNXR6TWN5SmVHR2RxMmRqTzNEYkNJOHNqSS9VZ0h0cHozZ0gwZ1ZLK2w5ejBseTZ3YlVBK0JBPT0K",
-      "url": "https://api.github.com/repos/southglory/agorago-releases/releases/assets/826106476"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2w2NGk0bGdLYzNwWGtVVWU2YkxRS0lNQ0F2NXF0Tm5Rc1R4Z2FCZzVQTHBHVU9jTHlNam1mcHQ1K01PNWcwTDQvemR6Qk0rWHFsbElUY2s1dEcxVXBmdTFMK2txUndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkwMDI0CWZpbGU6QWdvcmFnb18wLjEzLjI2MV94NjRfZW4tVVMubXNpCnVUM0xXbkpDTWdJZVFuSFc3Tk8zRjdabjZPaEVXZ1FXRGxlTTVFWU5qWmx5aUtxVnE5ZzJoeVQyQzU5SXBmbC83T3lYMCs0dXE0dkR5cWZBSm1lTER3PT0K",
+      "url": "https://api.github.com/repos/southglory/agorago-releases/releases/assets/826475131"
     },
     "windows-x86_64-msi": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2w2NGk0bGdLYzB6RzdaNGdUMlI5bXVUeURZVUhZN0xxNUhORVgxeFQ2NXhCUUEvSTVUTmpxOVhtN2VmdWh2OTE5U25ieHZhbEZBVE56NjN5a25sWUltRkhQdWxpQXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjgzNTM2CWZpbGU6QWdvcmFnb18wLjEzLjI2MF94NjRfZW4tVVMubXNpCnBLdVAwSUUwbG1NUlJxeTMxb2VwTURBTlNxMVh2THdHNXR6TWN5SmVHR2RxMmRqTzNEYkNJOHNqSS9VZ0h0cHozZ0gwZ1ZLK2w5ejBseTZ3YlVBK0JBPT0K",
-      "url": "https://api.github.com/repos/southglory/agorago-releases/releases/assets/826106476"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2w2NGk0bGdLYzNwWGtVVWU2YkxRS0lNQ0F2NXF0Tm5Rc1R4Z2FCZzVQTHBHVU9jTHlNam1mcHQ1K01PNWcwTDQvemR6Qk0rWHFsbElUY2s1dEcxVXBmdTFMK2txUndBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkwMDI0CWZpbGU6QWdvcmFnb18wLjEzLjI2MV94NjRfZW4tVVMubXNpCnVUM0xXbkpDTWdJZVFuSFc3Tk8zRjdabjZPaEVXZ1FXRGxlTTVFWU5qWmx5aUtxVnE5ZzJoeVQyQzU5SXBmbC83T3lYMCs0dXE0dkR5cWZBSm1lTER3PT0K",
+      "url": "https://api.github.com/repos/southglory/agorago-releases/releases/assets/826475131"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2w2NGk0bGdLYzEzY3llOE5sZFhhaUpFQkNtMUpiMHh5Z2Myd2oxek11QjNGQzV3cW9iNWdaYm1iS25wM3Ftc0tId3VTa001YW5OZmw2TEtFYm0xRmRpTTNGdjNhdmdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjgzNTM0CWZpbGU6QWdvcmFnb18wLjEzLjI2MF94NjQtc2V0dXAuZXhlCk1EbUlxVkFzRU04QVZzL1RzcGpHRGhrTEEzRG13U1BjdUl3RkI5Z3B2RlJ3dmRHTmFPY1pYbnhFRVNwTTVRekxBS1gwTFEzSzk1UHk3TW0zUFN3UkFnPT0K",
-      "url": "https://api.github.com/repos/southglory/agorago-releases/releases/assets/826106521"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTM2w2NGk0bGdLYzZ3WFFpWForeDM0VjIyRWQwTzdKKzFYQmVOaWdtcDZqQkdXQVc3TEhWcktaWHdVc29FSmwxS0h0a3FtVUhJdW1NMlYrdk9oYkxwRndUN1pIbTNQVkFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjkwMDIzCWZpbGU6QWdvcmFnb18wLjEzLjI2MV94NjQtc2V0dXAuZXhlCkRRYTBHMWVJeDhBdC85YldpVlpsa0FzQTZ5enpsMGgyNnBuZjI4a2RIdStnT1FFZ0krOGd3SWkvVGIwc3FVcE9GYmdCUDE2Z3FtRG1US1FYVlVwOEFBPT0K",
+      "url": "https://api.github.com/repos/southglory/agorago-releases/releases/assets/826475242"
     }
   }
 }
